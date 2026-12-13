@@ -3,7 +3,7 @@ title: "Hushy"
 github: "https://github.com/Romanhery/Hushy"
 description: "I am building a 3d printer because I don't have one."
 created_at: "2026-12-12"
-total_time: "1h"
+total_time: "4h"
 ---
 
 # December 12, 2026: Research of Core XY
@@ -14,3 +14,21 @@ I researched about what a corexy gantry is and I have some understanding on how 
 ![](https://fabricate.hackclub-assets.com/9f785c7e544e90bdbd22c439bf70e94be3bb44ffeb4f65cbbf3b334d9b3cd57d/image-png/Screenshot%202026-12-12%20at%2011.55.31%E2%80%AFAM.png)
 
 **Total time spent: 1h**
+
+# December 13, 2026: First Prototype
+<!-- fabricate:entry 6131 -->
+
+What I did was multiple things.
+- I learned what linear rails are and what do they do.
+- I also learned how to use constraints and joints.
+- I made the first prototype for my gantry of my 3d printer.
+
+I first found linear rails online and put them in here. Then I added 2 of them together. After that I added an aluminum extrude frame on top. Then I added another linear rail with t slot nuts and m3 8mm socket head screws I added 6 of each. 
+
+What I am going to do next is make a custom part to connect the extrude and the linear rails and then add the timing belt and motors and the toolhead.
+
+![](https://fabricate.hackclub-assets.com/50b31bfdde0616ae3c37ad722b540ce2dc1d42d60fb614c686d74343c1b7b2fc/image-png/Screenshot%202026-12-13%20at%2012.56.54%E2%80%AFAM.png)
+![](https://fabricate.hackclub-assets.com/542f24d7499af1040131e6741af3ab727fc418b47b3dc6c0783c6f4ef0bab2e2/image-png/Screenshot%202026-12-13%20at%2012.58.57%E2%80%AFAM.png)
+![](https://fabricate.hackclub-assets.com/a891644bf23b67d743918bab6adcd2e17d07c99c3dfd819c0eb9e76f074280d3/image-png/Screenshot%202026-12-13%20at%2012.59.11%E2%80%AFAM.png)
+
+**Total time spent: 3h**
