@@ -1,0 +1,39 @@
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# --- VS Code ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# --- KiCad ---
+# Temporary & lock files
+*.lck
+~*.lck
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+*.tmp
+
+# Generated netlists & cache
+*-cache.lib
+*.net
+fp-info-cache
+
+# --- Fusion 360 ---
+# Temporary & recovery files
+*.f3d.bak
+*.f3z.bak
+*.~*
