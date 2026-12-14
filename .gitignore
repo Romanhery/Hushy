@@ -37,3 +37,4 @@ fp-info-cache
 *.f3d.bak
 *.f3z.bak
 *.~*
+.DS_Store
