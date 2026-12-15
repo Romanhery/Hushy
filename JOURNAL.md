@@ -3,7 +3,7 @@ title: "Hushy"
 github: "https://github.com/Romanhery/Hushy"
 description: "I am building a 3d printer because I don't have one."
 created_at: "2026-12-12"
-total_time: "6h"
+total_time: "9h"
 ---
 
 # December 12, 2026: Research of Core XY
@@ -58,3 +58,28 @@ I added linear rails and I made a carrige mechanism so that the two linear rails
 ![](https://fabricate.hackclub-assets.com/aa2bf292a960fe7b4e7633b5e17010ae192e7d50e1026ebd5dd0ad802680d9e5/image-png/Screenshot%202026-12-13%20at%203.46.31%E2%80%AFPM.png)
 
 **Total time spent: 2h**
+
+# December 14, 2026: Added the Chasis
+<!-- fabricate:entry 6350 -->
+
+## Devlog #4
+
+
+## Updates
+I removed the alumnium extrude and the other other linear rail because it was just an experiment so that I can know how it works. But I added the aluminum extrude and put them correctly. I also connected the base linear rails to the extrude with the t-slot nuts. No physcial connection with the extrude chasis yet. 
+
+
+## What I learned
+
+- I learned how I can connect a linear rail with extrude
+
+## Next Steps
+- **Add Timing Belt + Nema Stepper Motors:** So that I am going to be able to control the movement of the toolhead.
+- **Design Custom Mount:** I am going to do this so that the aluminum extrude can connect to the 2 linear rails.
+- **Add 90 deg fasteners for extrude :** I am going to be connecting the extrude with a multiple fasteners and gonna fasten them.
+- **Add Z axis :** I don't know how to do that but I am going to do it.
+
+![](https://fabricate.hackclub-assets.com/8c71f2c386f0f10b494d6e1928ea45566786e468f35c05fb5a7cfbe708f9cf68/image-png/Screenshot%202026-12-13%20at%2010.24.16%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/6780b3fba8be542fbb8fed8290d42d28d2d385b8a610a6320f8fa9079affd86a/image-png/Screenshot%202026-12-13%20at%2010.24.38%E2%80%AFPM.png)
+
+**Total time spent: 3h**
