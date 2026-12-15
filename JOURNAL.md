@@ -3,7 +3,7 @@ title: "Hushy"
 github: "https://github.com/Romanhery/Hushy"
 description: "I am building a 3d printer because I don't have one."
 created_at: "2026-12-12"
-total_time: "9h"
+total_time: "11h"
 ---
 
 # December 12, 2026: Research of Core XY
@@ -83,3 +83,28 @@ I removed the alumnium extrude and the other other linear rail because it was ju
 ![](https://fabricate.hackclub-assets.com/6780b3fba8be542fbb8fed8290d42d28d2d385b8a610a6320f8fa9079affd86a/image-png/Screenshot%202026-12-13%20at%2010.24.38%E2%80%AFPM.png)
 
 **Total time spent: 3h**
+
+# December 14, 2026 (entry 2): Bracket Testing
+<!-- fabricate:entry 6352 -->
+
+## Devlog #5
+
+
+## Updates
+I left the main assembly this time and I went to the linear carriage component page. I tested out some designs for a bracket that connects the linear carriages to the tool head carriage aluminum extrude. I really like this stuff and it is really fun seeing and unlocking the potential of parametric CAD.
+
+
+## What I learned
+
+- I learned how to make a custom bracket for a aluminum extrude.
+
+## Next Steps
+- **Add Timing Belt + Nema Stepper Motors:** So that I am going to be able to control the movement of the toolhead.
+- **Design Custom Mount:** I technically have this made but the one I made was just a test and an experiment but I am going to be trying to make a more professional part.
+- **Add 90 deg fasteners for extrude :** I am going to be connecting the extrude with a multiple fasteners and gonna fasten them.
+- **Add Z axis :** I don't know how to do that but I am going to do it.
+
+![](https://fabricate.hackclub-assets.com/3538d8962e52188a02ea1bcb6bf80b493908df0ecea427bec986d074ffa924b0/image-png/Screenshot%202026-12-14%20at%209.25.44%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/c1cca3d6e6816a50abb11f6ee661c5cd588a7d9b7a2fda1a2f08b2160cca6762/image-png/Screenshot%202026-12-14%20at%209.26.03%E2%80%AFPM.png)
+
+**Total time spent: 2h**
