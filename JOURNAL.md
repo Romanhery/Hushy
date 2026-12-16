@@ -3,7 +3,7 @@ title: "Hushy"
 github: "https://github.com/Romanhery/Hushy"
 description: "I am building a 3d printer because I don't have one."
 created_at: "2026-12-12"
-total_time: "11h"
+total_time: "13h 30m"
 ---
 
 # December 12, 2026: Research of Core XY
@@ -108,3 +108,40 @@ I left the main assembly this time and I went to the linear carriage component p
 ![](https://fabricate.hackclub-assets.com/c1cca3d6e6816a50abb11f6ee661c5cd588a7d9b7a2fda1a2f08b2160cca6762/image-png/Screenshot%202026-12-14%20at%209.26.03%E2%80%AFPM.png)
 
 **Total time spent: 2h**
+
+# December 15, 2026: Custom Brackets and Learning
+<!-- fabricate:entry 6462 -->
+
+## Devlog #6
+
+
+## Updates
+- I removed the whole carriage mechanism because I saw that it was easier for me to organize and edit everything when the components were seperate.
+
+- I also created the custom brackets in different components.
+
+
+## What I learned
+
+- I learned that M and the number next to it means how big the screw is.
+- I also learned how I can put fasteners from Autodesk Fusion instead of searching it online
+- Another thing I learned is that it automatically places them for me and sizes them which is very cool!
+
+
+## Next Steps (For Next Time)
+
+- **Custom brackets** I am going to put the brackets in the correct spot and I am going to add the correct screws for linear rails thing
+-**Measurement** I am going to make sure that everything is correctly measured and the correct size.
+
+## TODO LIST: 
+- **Add Timing Belt + Nema Stepper Motors:** So that I am going to be able to control the movement of the toolhead.
+- **Design Custom Mount:** I am going to do this so that the aluminum extrude can connect to the 2 linear rails.
+- **Add 90 deg fasteners for extrude :** I am going to be connecting the extrude with a multiple fasteners and gonna fasten them.
+- **Add Z axis :** I don't know how to do that but I am going to do it.
+
+![](https://fabricate.hackclub-assets.com/57044adb20ac566e1cd86a8241339a3269855570f4c53196191e0ded37bb2933/image-png/Screenshot%202026-12-15%20at%207.42.22%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/14cdcff032c04e34a91d0306ccd684047f9f5d8ea217b8b59fcf5ff153b5a021/image-png/Screenshot%202026-12-15%20at%207.42.32%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/676802cd7794943ddc53aeb582df2491931776f10fb3c4b9d920df06e604b586/image-png/Screenshot%202026-12-15%20at%207.43.06%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/d0237d5bb235994529e01c2c9ff2ddfb8adb9d88838e60304b37dcd7db00b647/image-png/Screenshot%202026-12-15%20at%207.43.40%E2%80%AFPM.png)
+
+**Total time spent: 2h 30m**
